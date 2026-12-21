@@ -11,7 +11,6 @@ A small, clean screen recorder for Windows.
 - Saves one video with sound, or video and audio as separate files
 - Optional smaller, compressed copy made while recording
 - MP4 or MKV, in H.264, H.265 or MPEG-4, at 30 or 60 FPS
-- Correct brightness on HDR monitors
 
 ## Use
 
@@ -20,7 +19,6 @@ Open `SimpleScreenRecorder.exe` and press **Start recording**. Everything else i
 
 - Recordings go to `Videos\SimpleScreenRecorder`, unless you choose another folder.
 - Settings are kept in `%APPDATA%\SimpleScreenRecorder\settings.json`.
-- A source that is muted when you start is not recorded.
 
 ## Run from source
 
@@ -45,5 +43,4 @@ Run the tests:
 .\.venv\Scripts\python.exe -m PyInstaller --noconfirm packaging/SimpleScreenRecorder.spec
 ```
 
-The result is `dist\SimpleScreenRecorder.exe`. It contains [FFmpeg](https://ffmpeg.org), which is
-licensed under the GPL.
+The result is `dist\SimpleScreenRecorder.exe`. It contains [FFmpeg](https://ffmpeg.org).
