@@ -4,6 +4,8 @@
 
 A small, clean screen recorder for Windows.
 
+![The app with its live preview, volume sliders and settings](docs/screenshot.png)
+
 ## Features
 
 - Live preview, with a choice of monitor
@@ -43,4 +45,5 @@ Run the tests:
 .\.venv\Scripts\python.exe -m PyInstaller --noconfirm packaging/SimpleScreenRecorder.spec
 ```
 
-The result is `dist\SimpleScreenRecorder.exe`. It contains [FFmpeg](https://ffmpeg.org).
+The result is `dist\SimpleScreenRecorder.exe`. It contains [FFmpeg](https://ffmpeg.org),
+which is licensed under the [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
